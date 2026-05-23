@@ -1,9 +1,8 @@
 #pragma once
 
-// Include JUCE module headers directly from local JUCE checkout to avoid generated JuceHeader issues
-#include "C:/Users/dump_/source/waver-vst/JUCE/modules/juce_audio_basics/juce_audio_basics.h"
-#include "C:/Users/dump_/source/waver-vst/JUCE/modules/juce_audio_processors/juce_audio_processors.h"
-#include "C:/Users/dump_/source/waver-vst/JUCE/modules/juce_core/juce_core.h"
+#include <juce_audio_basics/juce_audio_basics.h>
+#include <juce_audio_processors/juce_audio_processors.h>
+#include <juce_core/juce_core.h>
 
 class WaverbAudioProcessor  : public juce::AudioProcessor
 {

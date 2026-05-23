@@ -1,8 +1,7 @@
 #pragma once
 
-// Include JUCE GUI modules directly
-#include "C:/Users/dump_/source/waver-vst/JUCE/modules/juce_gui_basics/juce_gui_basics.h"
-#include "C:/Users/dump_/source/waver-vst/JUCE/modules/juce_audio_basics/juce_audio_basics.h"
+#include <juce_gui_basics/juce_gui_basics.h>
+#include <juce_audio_basics/juce_audio_basics.h>
 #include "PluginProcessor.h"
 
 // ── Design tokens (from waver) ───────────────────────────────────────────

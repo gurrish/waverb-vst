@@ -28,9 +28,21 @@ target_sources(WaverbVST PRIVATE
     src/PluginEditor.h
 )
 
-# Ensure JUCE modules are reachable for the compiler (helps when JUCE_DIR layout differs)
-target_include_directories(WaverbVST PRIVATE ${JUCE_DIR}/modules)
+target_compile_definitions(WaverbVST
+    PUBLIC
+        JUCE_WEB_BROWSER=0
+        JUCE_USE_CURL=0
+        JUCE_VST3_CAN_REPLACE_VST2=0
+)
 
-target_compile_definitions(WaverbVST PRIVATE JUCE_WEB_BROWSER=0)
-
-# Link against juce::juce_audio_processors etc. JUCE's juce_add_plugin handles this.
+target_link_libraries(WaverbVST
+    PRIVATE
+        juce::juce_audio_basics
+        juce::juce_audio_devices
+        juce::juce_audio_processors
+        juce::juce_core
+        juce::juce_data_structures
+        juce::juce_events
+        juce::juce_graphics
+        juce::juce_gui_basics
+)
