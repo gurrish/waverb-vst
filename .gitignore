@@ -1,0 +1,23 @@
+# Build
+build/
+*.exe
+*.dll
+*.lib
+*.obj
+*.pdb
+
+# JUCE local files
+*.jucer
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Visual Studio
+.vs/
+*.vcxproj*
+
+# Editor
+.idea/
+*.sublime-project
+*.sublime-workspace
